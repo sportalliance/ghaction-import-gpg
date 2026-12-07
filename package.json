@@ -24,6 +24,9 @@
   "author": "CrazyMax",
   "license": "MIT",
   "packageManager": "yarn@4.19.0",
+  "resolutions": {
+    "tar": "8.0.2"
+  },
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/exec": "^3.0.0",
